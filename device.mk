@@ -4,6 +4,9 @@
 #
 LOCAL_PATH := device/acer/AcerOne8T482L
 
+# Vendor blobs
+$(call inherit-product, vendor/acer/AcerOne8T482L/AcerOne8T482L-vendor.mk)
+
 # Enable updating of APEXes
 $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
