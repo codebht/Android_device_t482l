@@ -87,4 +87,3 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 # Inherit proprietary files
-$(call inherit-product, vendor/acer/AcerOne8T482L/AcerOne8T482L-vendor.mk)

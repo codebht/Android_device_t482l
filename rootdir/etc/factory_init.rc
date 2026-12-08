@@ -194,7 +194,6 @@ sysclktz 0
 
 # Load properties from /system/ + /factory after fs mount.
     on load_system_props_action
-    load_system_props
 
     on load_persist_props_action
     load_persist_props

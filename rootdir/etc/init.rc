@@ -46,7 +46,6 @@ on boot
 
 # Load properties from /system/ + /factory after fs mount.
 on load_system_props_action
-    load_system_props
 
 on firmware_mounts_complete
    rm /dev/.booting

@@ -74,5 +74,4 @@ service remosaic_daemon /vendor/bin/remosaic_daemon
     disabled
 
 on charger
-    load_system_props
 

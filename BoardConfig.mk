@@ -113,3 +113,4 @@ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Inherit the proprietary files
 include vendor/acer/AcerOne8T482L/BoardConfigVendor.mk
+BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
