@@ -1,0 +1,1 @@
+Put the STOCK 92 KB boot DTB here as acer_t482l.dtb (from boot.img / extract-dtb/ / kernel repo boot/acer_t482l/dtb). Any *.dtb in this folder is concatenated into the boot image.
