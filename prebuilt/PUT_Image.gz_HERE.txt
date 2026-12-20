@@ -1,1 +1,0 @@
-Put the Image.gz built from acer-one-8-t482l-kernel-4.9 here (out/acer_t482l/arch/arm64/boot/Image.gz).
