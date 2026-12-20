@@ -2,11 +2,11 @@ LOCAL_PATH := device/acer/t482l
 
 # Acer One 8 T4-82L (Android 10 / LineageOS 17.1) device configuration.
 $(call inherit-product, frameworks/native/build/tablet-7in-xhdpi-2048-dalvik-heap.mk)
-$(call inherit-product, vendor/acer/AcerOne8T482L/AcerOne8T482L-vendor.mk)
+$(call inherit-product, vendor/acer/t482l/AcerOne8T482L-vendor.mk)
 
 PRODUCT_CHARACTERISTICS := tablet
 PRODUCT_AAPT_CONFIG := normal large xlarge
-PRODUCT_AAPT_PREF_CONFIG := 213dpi
+PRODUCT_AAPT_PREF_CONFIG := hdpi
 
 # fstab: first-stage mount (ramdisk) + vendor copy (mount_all / swapon_all).
 # NOTE: do not also extract vendor/etc/fstab.* in proprietary-files.txt.

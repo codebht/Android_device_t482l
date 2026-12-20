@@ -73,4 +73,6 @@ BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/device_framework_matrix.xml
 BOARD_VNDK_VERSION := current
 
-include vendor/acer/AcerOne8T482L/BoardConfigVendor.mk
+include vendor/acer/t482l/BoardConfigVendor.mk
+
+USE_XML_AUDIO_POLICY_CONF := 1
