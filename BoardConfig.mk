@@ -76,3 +76,4 @@ BOARD_VNDK_VERSION := current
 include vendor/acer/t482l/BoardConfigVendor.mk
 
 USE_XML_AUDIO_POLICY_CONF := 1
+BUILD_BROKEN_DUP_RULES := true
