@@ -90,3 +90,11 @@ TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 TARGET_KERNEL_CLANG_COMPILE := false               # NEW: keep GCC, newer Lineage may default to clang
 TARGET_KERNEL_ADDITIONAL_FLAGS := KCFLAGS=-Wno-maybe-uninitialized
+TARGET_KERNEL_CLANG_COMPILE := false
+
+
+DEVICE_MANIFEST_FILE += \
+    vendor/acer/t482l/proprietary/vendor/etc/vintf/manifest/android.hardware.gpu@1.0-service.xml
+
+# Fastbootd support
+TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/rootdir/etc/recovery.fstab
