@@ -21,3 +21,5 @@ PRODUCT_COPY_FILES += \
 
 # All HALs (audio 5.0, keymaster 3.0, health 2.0, graphics, power, ...) come from the stock vendor blobs.
 PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+# Fastbootd
+PRODUCT_PACKAGES += fastbootd
